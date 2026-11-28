@@ -1,0 +1,848 @@
+{
+  "version": 1,
+  "note": "KG Recap Live Studio — Dhamma Studio scene registry. Add a new scene by dropping the image into backgrounds/portrait or backgrounds/landscape, a thumbnail into thumbs/, and appending one object below (copy an existing scene and tune its carpet rails). All coordinates are percentages of the cover-cropped 9:16 or 16:9 stage.",
+  "characters": {
+    "woman": {
+      "heightMult": 1,
+      "hasSideProfile": true,
+      "poses": {
+        "standingBack": "characters/woman/standing_back.png",
+        "standingFace": "characters/woman/standing_face.png",
+        "sideProfile": "characters/woman/side_profile.png",
+        "sittingBack": "characters/woman/sitting_back.png",
+        "backPraying": "characters/woman/praying_back.png",
+        "offeringFlower": "characters/woman/offering_flower.png",
+        "offeringWater": "characters/woman/offering_water.png",
+        "offeringFruits": "characters/woman/offering_fruits.png"
+      }
+    },
+    "man": {
+      "heightMult": 1.03,
+      "hasSideProfile": true,
+      "poses": {
+        "standingBack": "characters/man/standing_back.png",
+        "standingFace": "characters/man/standing_face.png",
+        "sideProfile": "characters/man/side_profile.png",
+        "sittingBack": "characters/man/sitting_back.png",
+        "backPraying": "characters/man/praying_back.png",
+        "offeringFlower": "characters/man/offering_flower.png",
+        "offeringWater": "characters/man/offering_water.png",
+        "offeringFruits": "characters/man/offering_fruits.png"
+      }
+    }
+  },
+  "monks": [
+    {
+      "id": "pa_choke",
+      "name": "ပါချုပ်ဆရာတော်",
+      "frames": [
+        "monks/pa_choke/frame_1.png",
+        "monks/pa_choke/frame_2.png",
+        "monks/pa_choke/frame_3.png",
+        "monks/pa_choke/frame_4.png",
+        "monks/pa_choke/frame_5.png",
+        "monks/pa_choke/frame_6.png",
+        "monks/pa_choke/frame_7.png",
+        "monks/pa_choke/frame_8.png",
+        "monks/pa_choke/frame_9.png"
+      ]
+    },
+    {
+      "id": "sitagu",
+      "name": "သီတဂူဆရာတော်",
+      "frames": [
+        "monks/sitagu/frame_1.png",
+        "monks/sitagu/frame_2.png",
+        "monks/sitagu/frame_3.png",
+        "monks/sitagu/frame_4.png",
+        "monks/sitagu/frame_5.png",
+        "monks/sitagu/frame_6.png",
+        "monks/sitagu/frame_7.png",
+        "monks/sitagu/frame_8.png",
+        "monks/sitagu/frame_9.png"
+      ]
+    },
+    {
+      "id": "u_thumangala",
+      "name": "ဦးသုမင်္ဂလ",
+      "frames": [
+        "monks/u_thumangala/frame_1.png",
+        "monks/u_thumangala/frame_2.png",
+        "monks/u_thumangala/frame_3.png",
+        "monks/u_thumangala/frame_4.png",
+        "monks/u_thumangala/frame_5.png",
+        "monks/u_thumangala/frame_6.png",
+        "monks/u_thumangala/frame_7.png",
+        "monks/u_thumangala/frame_8.png",
+        "monks/u_thumangala/frame_9.png"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "p1",
+      "ratio": "portrait",
+      "name": "1. Original",
+      "fullName": "Original Golden Buddha (Red Carpet)",
+      "vpY": 23,
+      "altarY": 43.2,
+      "rowTopY": 44,
+      "rowBotY": 93.2,
+      "spawnY": 114,
+      "rowCols": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "projBlend": 0.45,
+      "aisleTopX": 50,
+      "aisleBotX": 50,
+      "topLeftOuter": 20.2,
+      "topLeftInner": 44.8,
+      "botLeftOuter": 7.6,
+      "botLeftInner": 37.6,
+      "topRightInner": 55.2,
+      "topRightOuter": 79.8,
+      "botRightInner": 62.4,
+      "botRightOuter": 92.4,
+      "topHeightPct": 9.4,
+      "botHeightPct": 22,
+      "worshipXs": [
+        50,
+        42.2,
+        57.8,
+        34.8,
+        65.2,
+        27.6,
+        72.4,
+        20.6,
+        79.4
+      ],
+      "fx": {
+        "skyMaxY": 0.4,
+        "smokeSources": [
+          {
+            "x": 0.42,
+            "y": 0.37
+          },
+          {
+            "x": 0.58,
+            "y": 0.37
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.5,
+          "y": 0.16
+        },
+        "petalColors": [
+          "#fef3c7",
+          "#fbcfe8",
+          "#fde68a"
+        ],
+        "mistTint": [
+          255,
+          248,
+          232
+        ]
+      },
+      "background": "backgrounds/portrait/p1_original.jpg",
+      "thumb": "thumbs/bg_p1_original.jpg"
+    },
+    {
+      "id": "p2",
+      "ratio": "portrait",
+      "name": "2. Emerald",
+      "fullName": "White Buddha (Emerald Carpet)",
+      "vpY": 23,
+      "altarY": 43.8,
+      "rowTopY": 44.4,
+      "rowBotY": 93,
+      "spawnY": 114,
+      "rowCols": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "projBlend": 0.45,
+      "aisleTopX": 50,
+      "aisleBotX": 50,
+      "topLeftOuter": 20.6,
+      "topLeftInner": 44.4,
+      "botLeftOuter": 7.2,
+      "botLeftInner": 38.8,
+      "topRightInner": 55.6,
+      "topRightOuter": 79.4,
+      "botRightInner": 61.2,
+      "botRightOuter": 92.8,
+      "topHeightPct": 9.2,
+      "botHeightPct": 21.8,
+      "worshipXs": [
+        50,
+        42.2,
+        57.8,
+        34.8,
+        65.2,
+        27.6,
+        72.4,
+        20.8,
+        79.2
+      ],
+      "fx": {
+        "skyMaxY": 0.4,
+        "smokeSources": [
+          {
+            "x": 0.4,
+            "y": 0.38
+          },
+          {
+            "x": 0.6,
+            "y": 0.38
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.5,
+          "y": 0.15
+        },
+        "petalColors": [
+          "#fce7f3",
+          "#ffffff",
+          "#fde68a"
+        ],
+        "mistTint": [
+          240,
+          250,
+          255
+        ]
+      },
+      "background": "backgrounds/portrait/p2_emerald.jpg",
+      "thumb": "thumbs/bg_p2_emerald.jpg"
+    },
+    {
+      "id": "p3",
+      "ratio": "portrait",
+      "name": "3. Waterfall",
+      "fullName": "Forest Waterfall Buddha (Wide Stone Aisle)",
+      "vpY": 26,
+      "altarY": 46.8,
+      "rowTopY": 47,
+      "rowBotY": 91.5,
+      "spawnY": 114,
+      "rowCols": [
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "projBlend": 0.44,
+      "aisleTopX": 49,
+      "aisleBotX": 50.6,
+      "topLeftOuter": 6.8,
+      "topLeftInner": 38.8,
+      "botLeftOuter": 5.5,
+      "botLeftInner": 17.5,
+      "topRightInner": 59.5,
+      "topRightOuter": 93.2,
+      "botRightInner": 82.5,
+      "botRightOuter": 94.5,
+      "topHeightPct": 8.6,
+      "botHeightPct": 16.5,
+      "worshipXs": [
+        49,
+        40.8,
+        57.2,
+        32.6,
+        65.4,
+        24.4,
+        73.6,
+        16.2,
+        81.8
+      ],
+      "fx": {
+        "skyMaxY": 0.44,
+        "smokeSources": [
+          {
+            "x": 0.39,
+            "y": 0.41
+          },
+          {
+            "x": 0.61,
+            "y": 0.41
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.5,
+          "y": 0.12
+        },
+        "petalColors": [
+          "#ecfdf5",
+          "#fef9c3",
+          "#d1fae5"
+        ],
+        "mistTint": [
+          232,
+          248,
+          246
+        ]
+      },
+      "background": "backgrounds/portrait/p3_waterfall.jpg",
+      "thumb": "thumbs/bg_p3_waterfall.jpg"
+    },
+    {
+      "id": "p4",
+      "ratio": "portrait",
+      "name": "4. Sunset",
+      "fullName": "Ocean Sunset Buddha (Rose Carpet)",
+      "vpY": 22,
+      "altarY": 43.2,
+      "rowTopY": 43.8,
+      "rowBotY": 88.2,
+      "spawnY": 114,
+      "rowCols": [
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "projBlend": 0.44,
+      "aisleTopX": 50.4,
+      "aisleBotX": 53.5,
+      "topLeftOuter": 5.8,
+      "topLeftInner": 39.5,
+      "botLeftOuter": 5.5,
+      "botLeftInner": 18.8,
+      "topRightInner": 62.5,
+      "topRightOuter": 94.2,
+      "botRightInner": 85,
+      "botRightOuter": 95.4,
+      "topHeightPct": 8.4,
+      "botHeightPct": 15.8,
+      "worshipXs": [
+        50.4,
+        42.2,
+        58.6,
+        34,
+        66.8,
+        25.8,
+        75,
+        17.6,
+        83.2
+      ],
+      "fx": {
+        "skyMaxY": 0.39,
+        "smokeSources": [
+          {
+            "x": 0.38,
+            "y": 0.36
+          },
+          {
+            "x": 0.62,
+            "y": 0.36
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.12,
+          "y": 0.3
+        },
+        "petalColors": [
+          "#fed7aa",
+          "#fbcfe8",
+          "#fef08a"
+        ],
+        "mistTint": [
+          255,
+          232,
+          210
+        ]
+      },
+      "background": "backgrounds/portrait/p4_sunset.jpg",
+      "thumb": "thumbs/bg_p4_sunset.jpg"
+    },
+    {
+      "id": "p5",
+      "ratio": "portrait",
+      "name": "5. Bagan",
+      "fullName": "Bagan Golden Buddha (Royal Maroon Carpet)",
+      "vpY": 20,
+      "altarY": 41.4,
+      "rowTopY": 42,
+      "rowBotY": 90.8,
+      "spawnY": 114,
+      "rowCols": [
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "projBlend": 0.44,
+      "aisleTopX": 50,
+      "aisleBotX": 50.8,
+      "topLeftOuter": 6.5,
+      "topLeftInner": 39.8,
+      "botLeftOuter": 5.8,
+      "botLeftInner": 26.2,
+      "topRightInner": 60.2,
+      "topRightOuter": 93.5,
+      "botRightInner": 74,
+      "botRightOuter": 94.2,
+      "topHeightPct": 8.8,
+      "botHeightPct": 18.8,
+      "worshipXs": [
+        50,
+        41.6,
+        58.4,
+        33.2,
+        66.8,
+        24.8,
+        75.2,
+        16.4,
+        83.6
+      ],
+      "fx": {
+        "skyMaxY": 0.37,
+        "smokeSources": [
+          {
+            "x": 0.38,
+            "y": 0.35
+          },
+          {
+            "x": 0.62,
+            "y": 0.35
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.5,
+          "y": 0.1
+        },
+        "petalColors": [
+          "#fde68a",
+          "#fed7aa",
+          "#ffffff"
+        ],
+        "mistTint": [
+          255,
+          240,
+          212
+        ]
+      },
+      "background": "backgrounds/portrait/p5_bagan.jpg",
+      "thumb": "thumbs/bg_p5_bagan.jpg"
+    },
+    {
+      "id": "p6",
+      "ratio": "portrait",
+      "name": "6. Lake Blue",
+      "fullName": "Jacaranda Lake Buddha (Royal Blue Carpet)",
+      "vpY": 18,
+      "altarY": 39.6,
+      "rowTopY": 40,
+      "rowBotY": 89,
+      "spawnY": 114,
+      "rowCols": [
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "projBlend": 0.44,
+      "aisleTopX": 50,
+      "aisleBotX": 50.6,
+      "topLeftOuter": 5.8,
+      "topLeftInner": 37.8,
+      "botLeftOuter": 5.4,
+      "botLeftInner": 18,
+      "topRightInner": 62.2,
+      "topRightOuter": 94.2,
+      "botRightInner": 82.2,
+      "botRightOuter": 94.8,
+      "topHeightPct": 8.2,
+      "botHeightPct": 16,
+      "worshipXs": [
+        50,
+        41.8,
+        58.2,
+        33.6,
+        66.4,
+        25.4,
+        74.6,
+        17.2,
+        82.8
+      ],
+      "fx": {
+        "skyMaxY": 0.34,
+        "smokeSources": [
+          {
+            "x": 0.41,
+            "y": 0.32
+          },
+          {
+            "x": 0.59,
+            "y": 0.32
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.68,
+          "y": 0.14
+        },
+        "petalColors": [
+          "#d8b4fe",
+          "#c084fc",
+          "#f5d0fe",
+          "#fef9c3"
+        ],
+        "mistTint": [
+          242,
+          238,
+          255
+        ]
+      },
+      "background": "backgrounds/portrait/p6_lake_blue.jpg",
+      "thumb": "thumbs/bg_p6_lake_blue.jpg"
+    },
+    {
+      "id": "p7",
+      "ratio": "portrait",
+      "name": "7. Snow Mtn",
+      "fullName": "Snow Mountain Buddha (Orange Carpet)",
+      "vpY": 22,
+      "altarY": 42.6,
+      "rowTopY": 43,
+      "rowBotY": 88.8,
+      "spawnY": 114,
+      "rowCols": [
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "projBlend": 0.44,
+      "aisleTopX": 50,
+      "aisleBotX": 51,
+      "topLeftOuter": 5.8,
+      "topLeftInner": 38.2,
+      "botLeftOuter": 5.4,
+      "botLeftInner": 17.4,
+      "topRightInner": 61.8,
+      "topRightOuter": 94.2,
+      "botRightInner": 83.2,
+      "botRightOuter": 94.8,
+      "topHeightPct": 8.2,
+      "botHeightPct": 15.8,
+      "worshipXs": [
+        50,
+        41.8,
+        58.2,
+        33.6,
+        66.4,
+        25.4,
+        74.6,
+        17.2,
+        82.8
+      ],
+      "fx": {
+        "skyMaxY": 0.38,
+        "smokeSources": [
+          {
+            "x": 0.39,
+            "y": 0.37
+          },
+          {
+            "x": 0.61,
+            "y": 0.37
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.5,
+          "y": 0.15
+        },
+        "petalColors": [
+          "#fef3c7",
+          "#ffffff",
+          "#fed7aa"
+        ],
+        "mistTint": [
+          238,
+          248,
+          255
+        ]
+      },
+      "background": "backgrounds/portrait/p7_snow_mountain.jpg",
+      "thumb": "thumbs/bg_p7_snow_mountain.jpg"
+    },
+    {
+      "id": "l1",
+      "ratio": "landscape",
+      "name": "Landscape 1 — Lake Pavilion Royal Blue",
+      "fullName": "Lake Pavilion Golden Buddha (16:9 Royal Blue)",
+      "vpY": 31,
+      "altarY": 52,
+      "rowTopY": 52.4,
+      "rowBotY": 91.6,
+      "spawnY": 118,
+      "rowCols": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "projBlend": 0.42,
+      "aisleTopX": 50,
+      "aisleBotX": 50.2,
+      "topLeftOuter": 24.8,
+      "topLeftInner": 45.2,
+      "botLeftOuter": 5.2,
+      "botLeftInner": 38.6,
+      "topRightInner": 54.8,
+      "topRightOuter": 75.2,
+      "botRightInner": 61.4,
+      "botRightOuter": 94.8,
+      "topHeightPct": 12.6,
+      "botHeightPct": 27,
+      "worshipXs": [
+        50,
+        44.4,
+        55.6,
+        38.8,
+        61.2,
+        33.2,
+        66.8,
+        27.6,
+        72.4
+      ],
+      "fx": {
+        "skyMaxY": 0.47,
+        "smokeSources": [
+          {
+            "x": 0.43,
+            "y": 0.42
+          },
+          {
+            "x": 0.57,
+            "y": 0.42
+          }
+        ],
+        "rayOrigin": {
+          "x": 0.5,
+          "y": 0.12
+        },
+        "petalColors": [
+          "#fbcfe8",
+          "#fef3c7",
+          "#ffffff"
+        ],
+        "mistTint": [
+          242,
+          248,
+          255
+        ]
+      },
+      "background": "backgrounds/landscape/l1_lake_pavilion.jpg",
+      "thumb": "thumbs/bg_l1_lake_pavilion.jpg"
+    },
+    {
+      "id": "l2",
+      "ratio": "landscape",
+      "name": "2. Alpine Lake (ဆရာတော်)",
+      "fullName": "Alpine Lake Sermon Grounds (16:9 Sayadaw)",
+      "vpY": 28,
+      "altarY": 45.8,
+      "rowTopY": 47.4,
+      "rowBotY": 92.5,
+      "spawnY": 116,
+      "rowCols": [5, 5, 5, 4, 4],
+      "projBlend": 0.42,
+      "aisleTopX": 50,
+      "aisleBotX": 50,
+      "topLeftOuter": 9.0,
+      "topLeftInner": 41.2,
+      "botLeftOuter": 8.5,
+      "botLeftInner": 30.5,
+      "topRightInner": 58.8,
+      "topRightOuter": 91.0,
+      "botRightInner": 69.5,
+      "botRightOuter": 91.5,
+      "topHeightPct": 11.8,
+      "botHeightPct": 25.0,
+      "worshipXs": [50, 44.5, 55.5, 39.0, 61.0, 33.5, 66.5],
+      "monkSlot": { "x": 50, "y": 40.6, "heightPct": 29.5 },
+      "fx": {
+        "skyMaxY": 0.42,
+        "smokeSources": [
+          { "x": 0.30, "y": 0.37 },
+          { "x": 0.70, "y": 0.37 }
+        ],
+        "rayOrigin": { "x": 0.08, "y": 0.08 },
+        "petalColors": ["#ffffff", "#fef3c7", "#fbcfe8"],
+        "mistTint": [235, 246, 255]
+      },
+      "background": "backgrounds/landscape/l2_alpine_lake.jpg",
+      "thumb": "thumbs/bg_l2_alpine_lake.jpg"
+    },
+    {
+      "id": "l3",
+      "ratio": "landscape",
+      "name": "3. Rainforest Waterfall (ဆရာတော်)",
+      "fullName": "Rainforest Waterfall Sermon Grounds (16:9 Sayadaw)",
+      "vpY": 28,
+      "altarY": 45.2,
+      "rowTopY": 46.8,
+      "rowBotY": 92.5,
+      "spawnY": 116,
+      "rowCols": [5, 5, 5, 4, 4],
+      "projBlend": 0.42,
+      "aisleTopX": 50,
+      "aisleBotX": 50,
+      "topLeftOuter": 9.0,
+      "topLeftInner": 41.2,
+      "botLeftOuter": 8.5,
+      "botLeftInner": 30.2,
+      "topRightInner": 58.8,
+      "topRightOuter": 91.0,
+      "botRightInner": 69.8,
+      "botRightOuter": 91.5,
+      "topHeightPct": 11.8,
+      "botHeightPct": 25.0,
+      "worshipXs": [50, 44.5, 55.5, 39.0, 61.0, 33.5, 66.5],
+      "monkSlot": { "x": 50, "y": 39.8, "heightPct": 29.5 },
+      "fx": {
+        "skyMaxY": 0.41,
+        "smokeSources": [
+          { "x": 0.34, "y": 0.34 },
+          { "x": 0.50, "y": 0.32 },
+          { "x": 0.66, "y": 0.34 }
+        ],
+        "rayOrigin": { "x": 0.50, "y": 0.06 },
+        "petalColors": ["#dcfce7", "#fef3c7", "#ffffff"],
+        "mistTint": [230, 252, 248]
+      },
+      "background": "backgrounds/landscape/l3_rainforest_waterfall.jpg",
+      "thumb": "thumbs/bg_l3_rainforest_waterfall.jpg"
+    },
+    {
+      "id": "l4",
+      "ratio": "landscape",
+      "name": "4. Misty Mountain Sunset (ဆရာတော်)",
+      "fullName": "Misty Mountain Sunset Sermon Grounds (16:9 Sayadaw)",
+      "vpY": 27,
+      "altarY": 43.2,
+      "rowTopY": 45.0,
+      "rowBotY": 92.5,
+      "spawnY": 116,
+      "rowCols": [5, 5, 5, 4, 4],
+      "projBlend": 0.42,
+      "aisleTopX": 50,
+      "aisleBotX": 50,
+      "topLeftOuter": 9.0,
+      "topLeftInner": 41.2,
+      "botLeftOuter": 8.5,
+      "botLeftInner": 30.5,
+      "topRightInner": 58.8,
+      "topRightOuter": 91.0,
+      "botRightInner": 69.5,
+      "botRightOuter": 91.5,
+      "topHeightPct": 11.6,
+      "botHeightPct": 25.0,
+      "worshipXs": [50, 44.5, 55.5, 39.0, 61.0, 33.5, 66.5],
+      "monkSlot": { "x": 50, "y": 37.8, "heightPct": 29.0 },
+      "fx": {
+        "skyMaxY": 0.39,
+        "smokeSources": [
+          { "x": 0.25, "y": 0.33 },
+          { "x": 0.75, "y": 0.33 }
+        ],
+        "rayOrigin": { "x": 0.72, "y": 0.16 },
+        "petalColors": ["#fde68a", "#fbcfe8", "#fed7aa"],
+        "mistTint": [255, 232, 210]
+      },
+      "background": "backgrounds/landscape/l4_misty_mountain_sunset.jpg",
+      "thumb": "thumbs/bg_l4_misty_mountain_sunset.jpg"
+    },
+    {
+      "id": "l5",
+      "ratio": "landscape",
+      "name": "5. Bamboo Grove (ဆရာတော်)",
+      "fullName": "Serene Bamboo Grove Sermon Grounds (16:9 Sayadaw)",
+      "vpY": 31,
+      "altarY": 51.2,
+      "rowTopY": 52.6,
+      "rowBotY": 93.0,
+      "spawnY": 116,
+      "rowCols": [5, 5, 5, 4, 4],
+      "projBlend": 0.42,
+      "aisleTopX": 50,
+      "aisleBotX": 50,
+      "topLeftOuter": 9.0,
+      "topLeftInner": 40.8,
+      "botLeftOuter": 8.5,
+      "botLeftInner": 29.0,
+      "topRightInner": 59.2,
+      "topRightOuter": 91.0,
+      "botRightInner": 71.0,
+      "botRightOuter": 91.5,
+      "topHeightPct": 12.0,
+      "botHeightPct": 25.2,
+      "worshipXs": [50, 44.2, 55.8, 38.5, 61.5, 33.0, 67.0],
+      "monkSlot": { "x": 50, "y": 46.8, "heightPct": 30.0 },
+      "fx": {
+        "skyMaxY": 0.46,
+        "smokeSources": [
+          { "x": 0.34, "y": 0.42 },
+          { "x": 0.66, "y": 0.42 }
+        ],
+        "rayOrigin": { "x": 0.50, "y": 0.08 },
+        "petalColors": ["#dcfce7", "#fef3c7", "#ffffff"],
+        "mistTint": [232, 248, 236]
+      },
+      "background": "backgrounds/landscape/l5_bamboo_grove.jpg",
+      "thumb": "thumbs/bg_l5_bamboo_grove.jpg"
+    },
+    {
+      "id": "l6",
+      "ratio": "landscape",
+      "name": "6. Lotus Lake Dawn (ဆရာတော်)",
+      "fullName": "Lotus Lake Dawn Sermon Grounds (16:9 Sayadaw)",
+      "vpY": 28,
+      "altarY": 45.2,
+      "rowTopY": 46.8,
+      "rowBotY": 92.5,
+      "spawnY": 116,
+      "rowCols": [5, 5, 5, 4, 4],
+      "projBlend": 0.42,
+      "aisleTopX": 50,
+      "aisleBotX": 50,
+      "topLeftOuter": 9.0,
+      "topLeftInner": 41.2,
+      "botLeftOuter": 8.5,
+      "botLeftInner": 30.5,
+      "topRightInner": 58.8,
+      "topRightOuter": 91.0,
+      "botRightInner": 69.5,
+      "botRightOuter": 91.5,
+      "topHeightPct": 11.8,
+      "botHeightPct": 25.0,
+      "worshipXs": [50, 44.5, 55.5, 39.0, 61.0, 33.5, 66.5],
+      "monkSlot": { "x": 50, "y": 39.6, "heightPct": 29.5 },
+      "fx": {
+        "skyMaxY": 0.41,
+        "smokeSources": [
+          { "x": 0.35, "y": 0.36 },
+          { "x": 0.65, "y": 0.36 }
+        ],
+        "rayOrigin": { "x": 0.51, "y": 0.19 },
+        "petalColors": ["#fbcfe8", "#fef3c7", "#ffffff"],
+        "mistTint": [255, 238, 230]
+      },
+      "background": "backgrounds/landscape/l6_lotus_lake_dawn.jpg",
+      "thumb": "thumbs/bg_l6_lotus_lake_dawn.jpg"
+    }
+  ]
+}
